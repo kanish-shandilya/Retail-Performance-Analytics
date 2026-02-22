@@ -62,6 +62,10 @@ Key Columns:
 * Country
 * Invoice Date
 
+
+
+The original dataset is excluded from this repository due to size limitations. A representative sample dataset is included for reference.
+
 ---
 
 ## 🧹 Data Preparation & Cleaning
@@ -184,4 +188,5 @@ It reflects practical, job-ready skills relevant to:
 * Business Analyst
 * Reporting Analyst
 * Retail Analytics Roles
+
 
